@@ -22,26 +22,26 @@
 
 
 
-import React from 'react';
-import Employee from './Emloyee Directory/Employe';
-function App() {
-  return (
-    <div>
-      <Employee/>
-    </div>
-  );
-}
-
-export default App;
-
 // import React from 'react';
-// import One from './Counter/One'
+// import Employee from './Emloyee Directory/Employe';
 // function App() {
 //   return (
 //     <div>
-//       <One/>
+//       <Employee/>
 //     </div>
 //   );
 // }
 
 // export default App;
+
+import React from 'react';
+import One from './Counter/One'
+function App() {
+  return (
+    <div>
+      <One/>
+    </div>
+  );
+}
+
+export default App;
